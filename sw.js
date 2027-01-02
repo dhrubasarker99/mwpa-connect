@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mwpa-connect-cache-v6';
+const CACHE_NAME = 'mwpa-connect-cache-v7';
 const STATIC_ASSETS = [
   './',
   './index.html',

@@ -1,0 +1,14 @@
+{
+  "version": "1.2.1",
+  "versionCode": 4,
+  "releasedAt": "2027-01-02",
+  "apkUrl": "https://dhrubasarker99.github.io/mwpa-connect/MWPA-Connect.apk",
+  "title": "MWPA Connect v1.2.1 — New Features & Update",
+  "highlights": [
+    "Brand-new Executive A4 Quotation & Invoice PDF layout across all 11 color themes",
+    "Automatic Reference Number on Page 2+ and Client + Company PDF filename",
+    "Dedicated Clients Directory & Event Totals (Revenue) sections in Company CRM",
+    "Direct member registration without OTP & auto-ready Google Calendar Sync",
+    "Smart App & Web Update Notifications with What's New highlights"
+  ]
+}

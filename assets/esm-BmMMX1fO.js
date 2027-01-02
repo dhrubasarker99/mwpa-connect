@@ -1,0 +1,1 @@
+import{J as i}from"./index-BktpF_8f.js";import"./react-vendor-BqH9RPIO.js";import"./lucide-icons-BNN-vvrA.js";import"./supabase-vendor-B06Vc3z3.js";const m=i("PushNotifications",{});export{m as PushNotifications};
